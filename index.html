@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tri Naldi – Guru Privat & Pendampingan Akademik di Pekanbaru</title>
+<meta name="description" content="Guru privat akademik, mengaji, komputer untuk TK–SMA di Rumbai–Pekanbaru, plus pendampingan akademik untuk tugas kuliah dan skripsi. Pesan lewat WhatsApp.">
+<meta property="og:title" content="Tri Naldi – Guru Privat & Pendampingan Akademik">
+<meta property="og:description" content="Les akademik, mengaji, komputer TK–SMA dan pendampingan tugas/skripsi di Rumbai–Pekanbaru. Pesan lewat WhatsApp.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14391f">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Tri Naldi – Guru Privat & Pendampingan Akademik","areaServed":"Rumbai, Pekanbaru","telephone":"+62895327471496","description":"Guru privat akademik, mengaji, komputer dan pendampingan akademik."}</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: { forest:'#14391f', leaf:'#1f5a30', gold:'#b08a3a', cream:'#faf6ec', sand:'#efe9d8', ink:'#1b1f1c' },
+    fontFamily: { serif:['Fraunces','Georgia','serif'], sans:['"Plus Jakarta Sans"','system-ui','sans-serif'] }
+  } }
+}
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  body{background:#faf6ec;color:#1b1f1c}
+  .tab-on{background:#14391f;color:#fff}
+  :focus-visible{outline:3px solid #b08a3a;outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .hero-in>*{animation:rise .7s ease both}
+  .hero-in>*:nth-child(2){animation-delay:.1s}.hero-in>*:nth-child(3){animation-delay:.2s}.hero-in>*:nth-child(4){animation-delay:.3s}
+  .fld{margin-top:.25rem;width:100%;border-radius:.75rem;border:1px solid rgba(20,57,31,.2);background:#fff;padding:.75rem 1rem;font-weight:400}
+  .lbl{display:block;font-weight:600;font-size:.875rem;margin-bottom:.5rem}
+  .lbl .fld,.lbl>textarea{margin-top:.5rem}
+  .fld:focus{border-color:#14391f;outline:3px solid rgba(176,138,58,.35)}
+  #orderForm{scroll-margin-top:90px}
+  .chip-s{display:inline-flex;gap:.5rem;align-items:center;font-size:.875rem;padding:.65rem 1rem;border-radius:.75rem;border:1px solid rgba(20,57,31,.2);background:#fff;transition:.15s;cursor:pointer}
+  .chip-s::before{content:"+";font-weight:700;opacity:.45}
+  .chip:hover .chip-s{border-color:#14391f}
+  .chip input:checked+.chip-s{background:#14391f;color:#fff;border-color:#14391f;box-shadow:0 6px 12px -6px rgba(20,57,31,.6)}
+  .chip input:checked+.chip-s::before{content:"✓";opacity:1}
+  .chip input:focus-visible+.chip-s{outline:3px solid #b08a3a;outline-offset:2px}
+  .seg-b{font-size:.875rem;padding:.6rem 1.1rem;border-radius:999px;border:1px solid rgba(20,57,31,.2);background:#fff;transition:.15s;cursor:pointer}
+  .seg-b:hover{border-color:#14391f}
+  .seg-b[aria-pressed=true]{background:#14391f;color:#fff;border-color:#14391f}
+  .svc{position:relative;text-align:left;border-radius:1rem;border:2px solid rgba(20,57,31,.15);background:rgba(255,255,255,.6);padding:1.25rem;transition:.15s}
+  .svc:hover{border-color:rgba(20,57,31,.5)}
+  .svc[aria-pressed=true]{border-color:#14391f;background:#fff;box-shadow:0 12px 26px -14px rgba(20,57,31,.6)}
+  .svc[aria-pressed=true]::after{content:"✓";position:absolute;top:.9rem;right:1rem;width:1.5rem;height:1.5rem;border-radius:999px;background:#14391f;color:#fff;display:grid;place-items:center;font-size:.75rem}
+  .stp{display:flex;align-items:center;gap:.5rem;flex:1;font-size:.75rem;font-weight:600;color:#6b7a70;cursor:default}
+  .stp span{width:1.75rem;height:1.75rem;flex:none;border-radius:999px;display:grid;place-items:center;background:#e4dfcf;font-size:.8rem}
+  .stp.on{color:#14391f}.stp.on span{background:#14391f;color:#fff}
+  .stp.done{color:#14391f;cursor:pointer}.stp.done span{background:#b08a3a;color:#fff}
+  [data-step]:not(.hidden){animation:rise .35s ease both}
+</style>
+</head>
+<body class="font-sans antialiased">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol></svg>
+
+<div id="promo" class="hidden bg-gold text-white text-center text-sm font-medium py-2 px-4"></div>
+<!-- NAV -->
+<header class="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b border-forest/10">
+  <nav class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#top" class="font-serif font-bold text-xl text-forest">Tri Naldi</a>
+    <div class="hidden md:flex gap-7 text-sm font-medium">
+      <a href="#layanan" class="hover:text-gold">Layanan</a>
+      <a href="#harga" class="hover:text-gold">Harga</a>
+      <a href="#alur" class="hover:text-gold">Cara pesan</a>
+      <a href="#pesan" class="hover:text-gold">Pemesanan</a>
+      <a href="#faq" class="hover:text-gold">Tanya jawab</a>
+    </div>
+    <a href="#pesan" class="bg-forest text-white text-sm font-semibold px-4 py-2 rounded-full hover:bg-leaf">Pesan sekarang</a>
+    <button id="menuBtn" type="button" class="md:hidden text-2xl text-forest px-2" aria-label="Menu" aria-expanded="false">☰</button>
+  </nav>
+  <div id="mnav" class="hidden md:hidden border-t border-forest/10 bg-cream px-5 py-3 flex flex-col gap-3 text-sm font-medium">
+    <a href="#layanan">Layanan</a><a href="#harga">Harga</a><a href="#alur">Cara pesan</a><a href="#pesan">Pemesanan</a><a href="#faq">Tanya jawab</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="max-w-6xl mx-auto px-5 pt-14 pb-16 grid md:grid-cols-5 gap-10 items-center">
+  <div class="md:col-span-3 hero-in">
+    <p class="text-sm font-semibold text-gold">Rumbai – Pekanbaru dan sekitarnya</p>
+    <h1 class="font-serif font-bold text-forest text-5xl sm:text-6xl leading-[1.05] mt-3">Belajar jadi lebih mudah, paham, dan berkah.</h1>
+    <p class="mt-5 text-lg text-ink/75 max-w-xl leading-relaxed">Guru privat untuk anak TK sampai SMA: pelajaran sekolah, mengaji, dan komputer. Untuk mahasiswa, tersedia pendampingan tugas kuliah dan skripsi.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="#pesan" class="bg-forest text-white font-semibold px-6 py-3 rounded-full hover:bg-leaf">Pesan lewat WhatsApp</a>
+      <a href="#layanan" class="border-2 border-forest text-forest font-semibold px-6 py-3 rounded-full hover:bg-forest hover:text-white">Lihat layanan</a>
+    </div>
+  </div>
+  <aside class="md:col-span-2 bg-forest text-white rounded-3xl p-7 shadow-xl">
+    <p class="font-serif italic text-xl leading-snug">“Investasi terbaik untuk masa depan anak.”</p>
+    <ul class="mt-6 space-y-3 text-sm">
+      <li class="flex gap-3"><span class="text-gold">✔</span>Pengajar ramah dan sabar</li>
+      <li class="flex gap-3"><span class="text-gold">✔</span>Waktu fleksibel</li>
+      <li class="flex gap-3"><span class="text-gold">✔</span>Pendekatan personal</li>
+      <li class="flex gap-3"><span class="text-gold">✔</span>Bisa datang ke rumah (area Pekanbaru)</li>
+    </ul>
+    <p class="mt-6 pt-5 border-t border-white/20 text-sm text-white/80">Cocok untuk TK, SD, SMP, SMA, dan mahasiswa.</p>
+  </aside>
+</section>
+
+<!-- LAYANAN -->
+<section id="layanan" class="bg-sand py-16">
+  <div class="max-w-6xl mx-auto px-5">
+    <h2 class="font-serif font-bold text-forest text-3xl sm:text-4xl">Pilih layanan yang kamu butuhkan</h2>
+    <div class="mt-7 inline-flex bg-white rounded-full p-1 border border-forest/15" role="tablist">
+      <button role="tab" data-tab="privat" class="tab px-5 py-2 rounded-full text-sm font-semibold tab-on">Guru Privat</button>
+      <button role="tab" data-tab="akademik" class="tab px-5 py-2 rounded-full text-sm font-semibold">Pendampingan Akademik</button>
+    </div>
+
+    <!-- Privat -->
+    <div id="tab-privat" class="mt-8 grid md:grid-cols-3 gap-6">
+      <article class="bg-white rounded-2xl p-7">
+        <h3 class="font-serif font-bold text-xl text-forest">Akademik</h3>
+        <ul class="mt-4 space-y-2 text-sm leading-relaxed">
+          <li>✔ Semua mata pelajaran</li><li>✔ Pendampingan PR</li><li>✔ Persiapan ulangan, UTS, dan UAS</li>
+        </ul>
+      </article>
+      <article class="bg-white rounded-2xl p-7">
+        <h3 class="font-serif font-bold text-xl text-forest">Mengaji</h3>
+        <ul class="mt-4 space-y-2 text-sm leading-relaxed">
+          <li>✔ Iqra’ / Al-Qur’an</li><li>✔ Tajwid</li><li>✔ Hafalan surat pendek</li><li>✔ Doa sehari-hari</li><li>✔ Pembiasaan akhlak baik</li>
+        </ul>
+      </article>
+      <article class="bg-white rounded-2xl p-7">
+        <h3 class="font-serif font-bold text-xl text-forest">Komputer</h3>
+        <ul class="mt-4 space-y-2 text-sm leading-relaxed">
+          <li>✔ Komputer dasar</li><li>✔ Microsoft Office (Word, Excel, PowerPoint)</li><li>✔ Dasar coding / pemrograman</li><li>✔ Metode belajar menyenangkan dan mudah dipahami</li>
+        </ul>
+      </article>
+      <div class="md:col-span-3 flex flex-wrap items-center justify-between gap-4 bg-forest text-white rounded-2xl px-7 py-5">
+        <p class="text-sm">Belajar nyaman, prestasi meningkat, akhlak terbentuk.</p>
+        <a href="#pesan" data-pick="privat" class="pick bg-gold text-white font-semibold text-sm px-5 py-2.5 rounded-full hover:opacity-90">Pesan guru privat</a>
+      </div>
+    </div>
+
+    <!-- Akademik -->
+    <div id="tab-akademik" class="mt-8 hidden">
+      <p class="max-w-2xl text-ink/75">Konsultasi dan bantuan untuk tugas kuliah, proposal, skripsi, dan tugas akhir. Kamu tetap yang mengerjakan; kami mendampingi supaya lebih terarah.</p>
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article class="bg-white rounded-2xl p-6"><h3 class="font-serif font-bold text-lg text-forest">Konsultasi topik dan metode</h3><p class="mt-2 text-sm text-ink/70">Menentukan topik dan metode penelitian yang tepat.</p></article>
+        <article class="bg-white rounded-2xl p-6"><h3 class="font-serif font-bold text-lg text-forest">Pendampingan penulisan</h3><p class="mt-2 text-sm text-ink/70">Membantu struktur dan alur tulisan.</p></article>
+        <article class="bg-white rounded-2xl p-6"><h3 class="font-serif font-bold text-lg text-forest">Pengolahan data dan analisis</h3><p class="mt-2 text-sm text-ink/70">Bantuan mengolah dan membaca data penelitian.</p></article>
+        <article class="bg-white rounded-2xl p-6"><h3 class="font-serif font-bold text-lg text-forest">Proofreading dan penyuntingan</h3><p class="mt-2 text-sm text-ink/70">Memeriksa ejaan, tata bahasa, dan kerapian.</p></article>
+      </div>
+      <ul class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-forest">
+        <li>✔ Profesional dan terpercaya</li><li>✔ Fleksibel (online/offline)</li><li>✔ Harga terjangkau</li><li>✔ Privasi terjaga</li>
+      </ul>
+      <a href="#pesan" data-pick="akademik" class="pick mt-6 inline-block bg-forest text-white font-semibold text-sm px-5 py-2.5 rounded-full hover:bg-leaf">Konsultasi akademik</a>
+    </div>
+  </div>
+</section>
+
+<!-- ALUR -->
+<section id="alur" class="max-w-6xl mx-auto px-5 py-16">
+  <h2 class="font-serif font-bold text-forest text-3xl sm:text-4xl">Cara pesan, empat langkah</h2>
+  <ol class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    <li class="border-l-4 border-gold pl-4"><span class="font-serif font-bold text-forest text-2xl">1</span><p class="font-semibold mt-1">Isi formulir</p><p class="text-sm text-ink/70 mt-1">Pilih layanan dan ceritakan kebutuhanmu di bawah.</p></li>
+    <li class="border-l-4 border-gold pl-4"><span class="font-serif font-bold text-forest text-2xl">2</span><p class="font-semibold mt-1">Kirim lewat WhatsApp</p><p class="text-sm text-ink/70 mt-1">Pesan otomatis terisi, tinggal kirim.</p></li>
+    <li class="border-l-4 border-gold pl-4"><span class="font-serif font-bold text-forest text-2xl">3</span><p class="font-semibold mt-1">Diskusi dan penawaran</p><p class="text-sm text-ink/70 mt-1">Kita sepakati jadwal dan biaya.</p></li>
+    <li class="border-l-4 border-gold pl-4"><span class="font-serif font-bold text-forest text-2xl">4</span><p class="font-semibold mt-1">Mulai belajar</p><p class="text-sm text-ink/70 mt-1">Pendampingan berjalan sesuai kesepakatan.</p></li>
+  </ol>
+</section>
+
+<!-- INFO -->
+<section id="info" class="max-w-6xl mx-auto px-5 pb-16">
+  <h2 class="font-serif font-bold text-forest text-3xl sm:text-4xl">Informasi yang perlu kamu tahu</h2>
+  <div class="mt-8 grid md:grid-cols-3 gap-6">
+    <article class="bg-white rounded-2xl p-7 border border-forest/10">
+      <h3 class="font-serif font-bold text-xl text-forest">Contoh materi</h3>
+      <dl class="mt-4 space-y-3 text-sm">
+        <div><dt class="font-semibold">Akademik</dt><dd class="text-ink/70">Matematika, IPA, IPS, Bahasa Indonesia, Bahasa Inggris, dan baca-tulis-hitung untuk TK/SD.</dd></div>
+        <div><dt class="font-semibold">Mengaji</dt><dd class="text-ink/70">Iqra’, lanjut Al-Qur’an, tajwid, hafalan surat pendek, dan doa harian.</dd></div>
+        <div><dt class="font-semibold">Komputer</dt><dd class="text-ink/70">Word, Excel, PowerPoint, dan dasar logika coding.</dd></div>
+      </dl>
+    </article>
+    <article class="bg-white rounded-2xl p-7 border border-forest/10">
+      <h3 class="font-serif font-bold text-forest text-xl">Persiapan sebelum mulai</h3>
+      <ul class="mt-4 space-y-2.5 text-sm text-ink/80">
+        <li>✔ Siapkan buku, PR, atau materi yang sedang dipelajari.</li>
+        <li>✔ Sediakan tempat belajar yang tenang.</li>
+        <li>✔ Siapkan laptop untuk les komputer atau pendampingan akademik.</li>
+        <li>✔ Catat bagian yang paling sulit, supaya sesi pertama tepat sasaran.</li>
+      </ul>
+    </article>
+    <article class="bg-white rounded-2xl p-7 border border-forest/10">
+      <h3 class="font-serif font-bold text-forest text-xl">Area dan waktu</h3>
+      <ul class="mt-4 space-y-2.5 text-sm text-ink/80">
+        <li>📍 Rumbai – Pekanbaru dan sekitarnya.</li>
+        <li>🏠 Guru bisa datang ke rumah (area Pekanbaru).</li>
+        <li>💻 Pendampingan akademik bisa online maupun offline.</li>
+        <li>🕒 Jadwal fleksibel, disepakati bersama lewat WhatsApp.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- HARGA -->
+<section id="harga" class="bg-sand py-16">
+  <div class="max-w-6xl mx-auto px-5">
+    <h2 class="font-serif font-bold text-forest text-3xl sm:text-4xl">Perkiraan harga</h2>
+    <p class="mt-2 text-ink/75 max-w-2xl">Semua angka di bawah hanya estimasi dan bisa disesuaikan dengan kebutuhan. Harga final disepakati lewat WhatsApp sebelum mulai.</p>
+    <div class="mt-8 grid md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl p-6"><h3 class="font-serif font-bold text-xl text-forest">Guru privat</h3><div id="tblPrivat" class="mt-4 text-sm"></div></div>
+      <div class="bg-white rounded-2xl p-6"><h3 class="font-serif font-bold text-xl text-forest">Pendampingan akademik</h3><div id="tblAkademik" class="mt-4 text-sm"></div></div>
+    </div>
+    <p id="hargaNote" class="mt-4 text-sm text-ink/65"></p>
+  </div>
+</section>
+
+<!-- PEMESANAN -->
+<section id="pesan" class="bg-forest py-16">
+  <div class="max-w-6xl mx-auto px-5">
+    <h2 class="font-serif font-bold text-white text-3xl sm:text-4xl">Pesan sekarang</h2>
+    <p class="text-white/75 mt-2 max-w-2xl">Tiga langkah singkat. Estimasi harga muncul langsung, lalu nota terkirim rapi ke WhatsApp. Belum ada pembayaran di tahap ini.</p>
+    <div class="mt-8 grid lg:grid-cols-5 gap-6 items-start">
+
+      <form id="orderForm" novalidate class="lg:col-span-3 bg-cream rounded-3xl p-6 sm:p-8 shadow-2xl">
+        <ol class="flex gap-2">
+          <li data-dot="1" class="stp on"><span>1</span>Layanan</li>
+          <li data-dot="2" class="stp"><span>2</span>Kebutuhan</li>
+          <li data-dot="3" class="stp"><span>3</span>Jadwal & kirim</li>
+        </ol>
+        <div class="h-1 bg-sand rounded-full mt-3 mb-7"><div id="bar" class="h-1 bg-gold rounded-full transition-all duration-300" style="width:33.3%"></div></div>
+        <select id="layanan_f" class="sr-only" tabindex="-1" aria-hidden="true"><option value="privat">Guru Privat</option><option value="akademik">Pendampingan Akademik</option></select>
+
+        <!-- Langkah 1 -->
+        <div data-step="1">
+          <h3 class="font-serif font-bold text-forest text-2xl">Layanan apa yang kamu butuhkan?</h3>
+          <div class="mt-5 grid sm:grid-cols-2 gap-4">
+            <button type="button" data-svc="privat" aria-pressed="true" class="svc">
+              <span class="font-serif font-bold text-lg text-forest">Guru Privat</span>
+              <span class="block text-sm text-ink/70 mt-1">Les akademik, mengaji, dan komputer untuk TK–SMA.</span>
+              <span class="block text-xs font-semibold text-gold mt-3">Mulai dari <b id="fromPrivat"></b> / pertemuan</span>
+            </button>
+            <button type="button" data-svc="akademik" aria-pressed="false" class="svc">
+              <span class="font-serif font-bold text-lg text-forest">Pendampingan Akademik</span>
+              <span class="block text-sm text-ink/70 mt-1">Tugas kuliah, proposal, skripsi, dan tugas akhir.</span>
+              <span class="block text-xs font-semibold text-gold mt-3">Mulai dari <b id="fromAkademik"></b></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Langkah 2 -->
+        <div data-step="2" class="hidden">
+          <div class="f-privat">
+            <h3 class="font-serif font-bold text-forest text-2xl">Mau belajar apa?</h3>
+            <p class="text-sm text-ink/65 mt-1">Pilih paket cepat atau pilih satu per satu.</p>
+            <div id="presets" class="mt-4 flex flex-wrap gap-2"></div>
+            <div class="flex items-center justify-between mt-6"><span class="lbl !mb-0">Pilih kebutuhan</span><span id="cnt" class="text-xs font-semibold text-gold">0 dipilih</span></div>
+            <div id="bidangPrivat" class="mt-3 space-y-5"></div>
+            <div class="mt-7"><span class="lbl">Jenjang anak</span><select id="jenjang" class="sr-only" tabindex="-1" aria-hidden="true"></select><div id="seg-jenjang" data-for="jenjang" class="flex flex-wrap gap-2"></div></div>
+            <div class="mt-6"><span class="lbl">Frekuensi belajar</span><select id="freq" class="sr-only" tabindex="-1" aria-hidden="true"><option value="1">1× seminggu</option><option value="2" selected>2× seminggu</option><option value="3">3× seminggu</option><option value="5">5× seminggu</option></select><div id="seg-freq" data-for="freq" class="flex flex-wrap gap-2"></div></div>
+          </div>
+          <div class="f-akademik">
+            <h3 class="font-serif font-bold text-forest text-2xl">Ceritakan kebutuhan akademikmu</h3>
+            <div class="mt-5"><span class="lbl">Jenis pendampingan</span><select id="jenis" class="sr-only" tabindex="-1" aria-hidden="true"></select><div id="seg-jenis" data-for="jenis" class="flex flex-wrap gap-2"></div></div>
+            <div class="mt-6"><span class="lbl">Paket pendampingan</span><select id="paket" class="sr-only" tabindex="-1" aria-hidden="true"></select><div id="seg-paket" data-for="paket" class="flex flex-wrap gap-2"></div></div>
+            <div class="mt-6 grid sm:grid-cols-2 gap-4">
+              <label class="lbl">Jenjang & jurusan<input id="prodi" class="fld" placeholder="Misal: S1 Manajemen"></label>
+              <label class="lbl">Judul / topik<input id="judul" class="fld" placeholder="Judul sementara boleh"></label>
+            </div>
+            <label class="lbl mt-5">Latar belakang singkat<textarea id="latar" rows="3" class="fld" placeholder="Masalah yang diteliti, metode (kuantitatif/kualitatif), dan progres sejauh ini"></textarea></label>
+            <span class="lbl mt-5">Bantuan yang dibutuhkan</span><div id="bidangAkademik" class="flex flex-wrap gap-2"></div>
+          </div>
+        </div>
+
+        <!-- Langkah 3 -->
+        <div data-step="3" class="hidden">
+          <h3 class="font-serif font-bold text-forest text-2xl">Jadwal dan data kamu</h3>
+          <div class="mt-5 grid sm:grid-cols-2 gap-4">
+            <label class="lbl f-privat">Jadwal yang diinginkan<input id="jadwal" class="fld" placeholder="Misal: Senin & Rabu sore"></label>
+            <label class="lbl f-privat">Alamat / area<input id="alamat" class="fld" placeholder="Misal: Rumbai, Pekanbaru"></label>
+            <label class="lbl f-akademik sm:col-span-2">Deadline<input id="deadline" type="date" class="fld"></label>
+          </div>
+          <div class="mt-5"><span class="lbl">Mode belajar</span><select id="mode" class="sr-only" tabindex="-1" aria-hidden="true"></select><div id="seg-mode" data-for="mode" class="flex flex-wrap gap-2"></div></div>
+          <div class="mt-5 grid sm:grid-cols-2 gap-4">
+            <label class="lbl">Nama<input id="nama" class="fld" placeholder="Nama kamu / orang tua"></label>
+            <label class="lbl">Catatan tambahan<input id="catatan" class="fld" placeholder="Hal lain yang perlu kami tahu"></label>
+          </div>
+          <details class="mt-6 rounded-2xl bg-white border border-forest/15 p-4 text-sm"><summary class="font-semibold cursor-pointer">Lihat pratinjau nota yang akan terkirim</summary><pre id="nota" class="mt-3 whitespace-pre-wrap font-sans text-xs text-ink/80"></pre></details>
+          <div id="fallback" class="hidden mt-4 rounded-2xl bg-white border border-forest/15 p-4 text-sm">
+            <p class="font-semibold text-forest">Kalau WhatsApp belum terbuka:</p>
+            <div class="mt-3 flex flex-wrap gap-3">
+              <a id="waLink" href="#" target="_blank" rel="noopener" class="bg-[#25D366] text-white font-semibold px-4 py-2 rounded-full">Buka WhatsApp</a>
+              <button type="button" id="copyNota" class="border-2 border-forest text-forest font-semibold px-4 py-2 rounded-full">Salin nota</button>
+            </div>
+          </div>
+        </div>
+
+        <p id="err" role="alert" class="hidden mt-5 text-sm font-medium text-red-700 bg-red-50 border border-red-200 rounded-xl px-4 py-2.5"></p>
+        <div class="mt-8 flex items-center justify-between gap-3">
+          <button type="button" id="prevBtn" class="hidden border-2 border-forest/30 text-forest font-semibold px-6 py-3 rounded-full hover:border-forest">← Kembali</button>
+          <span id="spacer"></span>
+          <button type="button" id="nextBtn" class="bg-forest text-white font-semibold px-7 py-3 rounded-full hover:bg-leaf">Lanjut →</button>
+          <button type="submit" id="sendBtn" class="hidden bg-[#128C4A] text-white font-semibold px-7 py-3 rounded-full hover:brightness-110"><svg class="w-5 h-5 inline -mt-0.5 mr-1.5" aria-hidden="true"><use href="#wa"/></svg>Kirim nota lewat WhatsApp</button>
+        </div>
+      </form>
+
+      <aside class="lg:col-span-2 lg:sticky lg:top-24 space-y-4">
+        <div class="bg-white rounded-3xl p-6 shadow-xl border-t-4 border-gold">
+          <p class="text-xs font-bold tracking-widest text-gold uppercase">Ringkasan pesanan</p>
+          <div id="est" class="mt-3 text-sm" aria-live="polite"></div>
+        </div>
+        <div class="rounded-3xl border border-white/20 p-6 text-white text-sm space-y-2.5">
+          <p class="font-semibold">Yang kamu dapat</p>
+          <p>✔ Estimasi harga langsung, tanpa harus chat dulu</p>
+          <p>✔ Nota rapi terkirim otomatis ke WhatsApp</p>
+          <p>✔ Harga bisa disesuaikan setelah diskusi</p>
+          <p>✔ Privasi data terjaga</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- PRINSIP -->
+<section class="max-w-6xl mx-auto px-5 pt-16">
+  <h2 class="font-serif font-bold text-forest text-3xl sm:text-4xl">Prinsip layanan kami</h2>
+  <div class="mt-8 grid md:grid-cols-3 gap-6">
+    <div class="border-l-4 border-gold pl-4"><h3 class="font-semibold">Privasi terjaga</h3><p class="text-sm text-ink/70 mt-1">Data dan dokumenmu hanya dipakai untuk keperluan layanan.</p></div>
+    <div class="border-l-4 border-gold pl-4"><h3 class="font-semibold">Karya tetap milikmu</h3><p class="text-sm text-ink/70 mt-1">Kami mendampingi supaya kamu paham dan bisa menulis sendiri, bukan mengerjakan karya yang dinilai atas namamu.</p></div>
+    <div class="border-l-4 border-gold pl-4"><h3 class="font-semibold">Harga terbuka</h3><p class="text-sm text-ink/70 mt-1">Estimasi ditampilkan di depan dan final disepakati sebelum mulai.</p></div>
+  </div>
+</section>
+
+<!-- TESTIMONI (tampil otomatis kalau TESTIMONI di script diisi) -->
+<section id="testi" class="hidden max-w-6xl mx-auto px-5 pt-16">
+  <h2 class="font-serif font-bold text-forest text-3xl sm:text-4xl">Kata mereka</h2>
+  <div id="testiList" class="mt-8 grid md:grid-cols-3 gap-6"></div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="max-w-3xl mx-auto px-5 py-16">
+  <h2 class="font-serif font-bold text-forest text-3xl sm:text-4xl">Pertanyaan yang sering muncul</h2>
+  <div class="mt-6 divide-y divide-forest/15 border-y border-forest/15">
+    <details class="py-4"><summary class="font-semibold cursor-pointer">Daerah mana saja yang dilayani?</summary><p class="mt-2 text-sm text-ink/75">Rumbai, Pekanbaru, dan sekitarnya. Guru bisa datang ke rumah di area Pekanbaru.</p></details>
+    <details class="py-4"><summary class="font-semibold cursor-pointer">Untuk usia berapa?</summary><p class="mt-2 text-sm text-ink/75">TK, SD, SMP, dan SMA. Pendampingan akademik tersedia untuk mahasiswa.</p></details>
+    <details class="py-4"><summary class="font-semibold cursor-pointer">Berapa biayanya?</summary><p class="mt-2 text-sm text-ink/75">Formulir pemesanan menampilkan estimasi harga dan waktu secara langsung. Angka finalnya disepakati setelah diskusi lewat WhatsApp.</p></details>
+    <details class="py-4"><summary class="font-semibold cursor-pointer">Apakah pendampingan akademik online juga bisa?</summary><p class="mt-2 text-sm text-ink/75">Bisa, online maupun offline, dan privasi data kamu dijaga.</p></details>
+    <details class="py-4"><summary class="font-semibold cursor-pointer">Bagaimana cara memulai?</summary><p class="mt-2 text-sm text-ink/75">Isi formulir pemesanan, kirim nota lewat WhatsApp, lalu kita atur jadwal dan biaya bersama.</p></details>
+    <details class="py-4"><summary class="font-semibold cursor-pointer">Apakah data dan dokumen saya aman?</summary><p class="mt-2 text-sm text-ink/75">Ya, data dan dokumenmu hanya dipakai untuk keperluan layanan dan tidak dibagikan ke pihak lain.</p></details>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-ink text-white/80 py-10">
+  <div class="max-w-6xl mx-auto px-5 flex flex-wrap justify-between gap-6 text-sm">
+    <div><p class="font-serif font-bold text-white text-lg">Tri Naldi</p><p class="mt-1">Guru Privat & Academic Assistance Service</p><p>Rumbai – Pekanbaru dan sekitarnya</p></div>
+    <div class="space-y-1">
+      <p>Guru Privat: <a id="f1" class="underline" href="#"></a></p>
+      <p>Pendampingan Akademik: <a id="f2" class="underline" href="#"></a></p>
+      <button id="share" type="button" class="mt-3 border border-white/40 rounded-full px-4 py-1.5 hover:bg-white/10">Bagikan web ini</button>
+    </div>
+  </div>
+</footer>
+
+<!-- Tombol WA melayang -->
+<div id="fabWrap" class="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3">
+  <div id="fabPanel" class="hidden w-72 bg-white rounded-2xl shadow-2xl border border-forest/10 overflow-hidden">
+    <div class="bg-[#075E54] text-white px-4 py-3 text-sm font-semibold">Halo! Mau tanya apa? Pilih topik, pesannya sudah kami siapkan.</div>
+    <div id="fabList" class="p-2"></div>
+  </div>
+  <button id="fab" type="button" aria-expanded="false" class="bg-[#25D366] text-white font-semibold text-sm pl-4 pr-5 py-3 rounded-full shadow-lg flex items-center gap-2 hover:brightness-95"><svg class="w-6 h-6" aria-hidden="true"><use href="#wa"/></svg>Chat WhatsApp</button>
+</div>
+
+<script>
+/* ====== PENGATURAN: ubah nomor di sini (format 62, tanpa 0 di depan & tanpa spasi) ====== */
+const WA = {
+  privat:   { number: '62895327471496', label: '0895 3274 71496', title: 'Guru Privat' },
+  akademik: { number: '6281264143413',  label: '0812 6414 3413',  title: 'Pendampingan Akademik' }
+};
+/* ======================================================================================== */
+
+/* ====== PROMO & TESTIMONI (opsional) ======
+   PROMO: isi teks untuk memunculkan banner di paling atas, kosongkan '' untuk menyembunyikan.
+   TESTIMONI: isi dengan testimoni asli, contoh: { nama:'Ibu Rina', peran:'Orang tua murid SD', isi:'Anak jadi lebih semangat belajar.' } */
+const PROMO = '';
+const TESTIMONI = [];
+
+/* ====== ESTIMASI HARGA (placeholder, ubah sesuai tarifmu, satuan rupiah) ====== */
+const PRICE = {
+  privat: { perPertemuan: { TK:[40000,60000], SD:[50000,75000], SMP:[60000,90000], SMA:[75000,120000] }, tambahanKomputer: 20000 },
+  akademik: {
+    'Tugas kuliah': { range:[75000,300000],    waktu:'1–5 hari' },
+    'Proposal':     { range:[500000,1500000],  waktu:'1–3 minggu' },
+    'Skripsi':      { range:[1500000,5000000], waktu:'1–3 bulan' },
+    'Tugas akhir':  { range:[1000000,4000000], waktu:'1–2 bulan' },
+    'Lainnya':      { range:null,              waktu:'Dibahas lewat WhatsApp' }
+  },
+  paket: { 'Konsultasi per sesi':1, 'Pendampingan rutin':1.25, 'Pendampingan intensif (review tiap bab & revisi)':1.6 }
+};
+const OPTIONS = {
+  privat: { mode:['Guru datang ke rumah (area Pekanbaru)','Online'],
+    bidang:['Semua mata pelajaran','Pendampingan PR','Persiapan ulangan/UTS/UAS','Iqra’ / Al-Qur’an','Tajwid','Hafalan surat pendek','Doa sehari-hari','Komputer dasar','Microsoft Office','Dasar coding'] },
+  akademik: { mode:['Online','Offline / tatap muka'],
+    bidang:['Konsultasi topik & metode','Pendampingan penulisan','Pengolahan data & analisis','Proofreading & penyuntingan'] }
+};
+const $ = id => document.getElementById(id);
+const sel = $('layanan_f');
+const rp = n => 'Rp ' + (Math.round(n/5000)*5000).toLocaleString('id-ID');
+const range = (a,b) => rp(a) + ' – ' + rp(b);
+const checked = id => [...document.querySelectorAll('#'+id+' input:checked')].map(i => i.value);
+
+function chips(id, arr){
+  $(id).innerHTML = arr.map(b => `<label class="chip"><input type="checkbox" value="${b}" class="sr-only"><span class="chip-s">${b}</span></label>`).join('');
+}
+function opts(id, arr){ $(id).innerHTML = arr.map(x => `<option>${x}</option>`).join(''); }
+
+function estimate(){
+  const k = sel.value;
+  if(k === 'privat'){
+    let [lo,hi] = PRICE.privat.perPertemuan[$('jenjang').value];
+    if(checked('bidangPrivat').some(b => /Komputer|Office|coding/.test(b))){ lo += PRICE.privat.tambahanKomputer; hi += PRICE.privat.tambahanKomputer; }
+    const f = +$('freq').value;
+    return { lines:[['Per pertemuan (±90 menit)', range(lo,hi)], ['Per bulan ('+f+'× seminggu)', range(lo*f*4, hi*f*4)], ['Mulai belajar','Biasanya 1–3 hari setelah sepakat']] };
+  }
+  const p = PRICE.akademik[$('jenis').value];
+  if(!p.range) return { lines:[['Harga','Dibahas setelah kami tahu kebutuhanmu'], ['Waktu', p.waktu]] };
+  const n = checked('bidangAkademik').length;
+  let m = (1 + 0.15*Math.max(0, n-1)) * PRICE.paket[$('paket').value], note = '';
+  if($('deadline').value){
+    const d = Math.ceil((new Date($('deadline').value) - new Date().setHours(0,0,0,0)) / 864e5);
+    if(d <= 3){ m *= 1.5; note = 'Deadline sangat dekat, ada biaya prioritas.'; }
+    else if(d <= 7){ m *= 1.25; note = 'Deadline kurang dari seminggu, ada biaya prioritas.'; }
+  }
+  const lines = [['Estimasi biaya', range(p.range[0]*m, p.range[1]*m)], ['Estimasi waktu', p.waktu]];
+  if(note) lines.push(['Catatan', note]);
+  return { lines };
+}
+function render(){
+  const e = estimate();
+  $('est').innerHTML = '<p class="font-semibold text-forest mb-2">Estimasi awal (bisa disesuaikan)</p>' +
+    e.lines.map(l => `<p class="flex justify-between gap-4 py-1 border-b border-forest/10 last:border-0"><span class="text-ink/70">${l[0]}</span><span class="font-semibold text-right">${l[1]}</span></p>`).join('') +
+    '<p class="mt-3 text-xs text-ink/60">Harga hanya estimasi dan bisa disesuaikan dengan kebutuhanmu. Harga dan waktu final disepakati lewat WhatsApp.</p>';
+  $('cnt').textContent = checked('bidangPrivat').length + ' dipilih';
+  $('nota').textContent = buildNota(e).replace(/[*_]/g,'');
+  return e;
+}
+function fillForm(){
+  const k = sel.value;
+  document.querySelectorAll('.f-privat').forEach(x => x.classList.toggle('hidden', k !== 'privat'));
+  document.querySelectorAll('.f-akademik').forEach(x => x.classList.toggle('hidden', k !== 'akademik'));
+  opts('mode', OPTIONS[k].mode); seg('mode');
+  document.querySelectorAll('.svc').forEach(b => b.setAttribute('aria-pressed', b.dataset.svc === k));
+  render(); updateFab();
+}
+function updateFab(){}
+opts('jenjang', Object.keys(PRICE.privat.perPertemuan));
+opts('jenis', Object.keys(PRICE.akademik));
+opts('paket', Object.keys(PRICE.paket));
+chips('bidangAkademik', OPTIONS.akademik.bidang);
+$('deadline').min = new Date().toISOString().slice(0,10);
+sel.addEventListener('change', fillForm);
+$('orderForm').addEventListener('input', render);
+$('orderForm').addEventListener('change', render);
+
+// Tab layanan
+document.querySelectorAll('.tab').forEach(btn => btn.addEventListener('click', () => {
+  const t = btn.dataset.tab;
+  document.querySelectorAll('.tab').forEach(b => b.classList.toggle('tab-on', b === btn));
+  $('tab-privat').classList.toggle('hidden', t !== 'privat');
+  $('tab-akademik').classList.toggle('hidden', t !== 'akademik');
+}));
+document.querySelectorAll('.pick').forEach(a => a.addEventListener('click', () => { sel.value = a.dataset.pick; fillForm(); }));
+
+// ===== Nota rapi untuk WhatsApp =====
+const NOTA_NO = 'TN-' + new Date().toISOString().slice(2,10).replace(/-/g,'') + '-' + (Math.floor(Math.random()*900)+100);
+const LINE = '━━━━━━━━━━━━━━━━━━';
+function buildNota(est){
+  const k = sel.value, w = WA[k], v = id => $(id).value.trim() || '-', j = a => a.join(', ') || '-';
+  const tgl = new Date().toLocaleDateString('id-ID', { day:'numeric', month:'long', year:'numeric' });
+  const detail = k === 'privat' ? [
+    ['Jenjang anak', $('jenjang').value], ['Belajar', j(checked('bidangPrivat'))], ['Frekuensi', $('freq').value + '× seminggu'],
+    ['Jadwal', v('jadwal')], ['Mode', $('mode').value], ['Alamat/area', v('alamat')]
+  ] : [
+    ['Jenis', $('jenis').value], ['Paket', $('paket').value], ['Jenjang & jurusan', v('prodi')], ['Judul/topik', v('judul')],
+    ['Latar belakang', v('latar')], ['Bantuan', j(checked('bidangAkademik'))], ['Deadline', v('deadline')], ['Mode', $('mode').value]
+  ];
+  return [
+    '*NOTA PEMESANAN*', '_Tri Naldi – ' + w.title + '_', LINE,
+    'No      : ' + NOTA_NO, 'Tanggal : ' + tgl, LINE,
+    '*DATA PEMESAN*', 'Nama : ' + v('nama'), LINE,
+    '*DETAIL PESANAN*', ...detail.map(d => '• ' + d[0] + ': ' + d[1]),
+    '• Catatan: ' + v('catatan'), LINE,
+    '*ESTIMASI (bisa disesuaikan)*', ...est.lines.map(l => '• ' + l[0] + ': ' + l[1]), LINE,
+    '_Harga di atas hanya estimasi dan dapat disesuaikan. Mohon konfirmasi jadwal, waktu, dan biaya final lewat chat ini. Terima kasih._'
+  ].join('\n');
+}
+
+// Kirim ke WhatsApp
+$('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  if(step < 3){ if(valid(step)) go(step + 1, true); return; }
+  if(!valid(3)) return;
+  const url = `https://wa.me/${WA[sel.value].number}?text=${encodeURIComponent(buildNota(render()))}`;
+  $('waLink').href = url;
+  $('fallback').classList.remove('hidden');
+  const w = window.open(url, '_blank');
+  if(!w) window.location.href = url;   // popup diblokir / browser dalam aplikasi: pindah langsung
+});
+$('copyNota').addEventListener('click', async () => {
+  const t = buildNota(render());
+  try { await navigator.clipboard.writeText(t); } catch(_) { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
+  $('copyNota').textContent = 'Nota tersalin ✔';
+});
+
+// Tombol WA melayang dengan template pesan
+const TEMPLATES = [
+  ['Tanya les akademik (TK–SMA)', 'privat', 'Halo Kak Tri Naldi, saya ingin bertanya tentang les privat akademik.\n\nJenjang anak: ...\nMata pelajaran: ...\nArea: ...\n\nApakah ada jadwal kosong dan berapa biayanya?'],
+  ['Tanya les mengaji', 'privat', 'Halo Kak Tri Naldi, saya ingin bertanya tentang les mengaji (Iqra’/Al-Qur’an/tajwid).\n\nUsia anak: ...\nKemampuan saat ini: ...\nArea: ...\n\nMohon info jadwal dan biayanya.'],
+  ['Tanya les komputer', 'privat', 'Halo Kak Tri Naldi, saya ingin bertanya tentang les komputer (Office/coding dasar).\n\nJenjang: ...\nYang ingin dipelajari: ...\n\nMohon info jadwal dan biayanya.'],
+  ['Konsultasi tugas / proposal / skripsi', 'akademik', 'Halo Kak Tri Naldi, saya ingin konsultasi pendampingan akademik.\n\nJenis (tugas/proposal/skripsi): ...\nJurusan: ...\nJudul/topik: ...\nDeadline: ...\n\nMohon info paket dan estimasi biayanya.'],
+  ['Tanya harga & jadwal', 'privat', 'Halo Kak Tri Naldi, saya ingin menanyakan daftar harga dan jadwal yang tersedia. Mohon infonya.']
+];
+$('fabList').innerHTML = TEMPLATES.map(t => `<a target="_blank" rel="noopener" href="https://wa.me/${WA[t[1]].number}?text=${encodeURIComponent(t[2])}" class="block px-3 py-2.5 rounded-xl text-sm hover:bg-sand">${t[0]}</a>`).join('');
+const fab = $('fab'), panel = $('fabPanel');
+const setPanel = open => { panel.classList.toggle('hidden', !open); fab.setAttribute('aria-expanded', open); };
+fab.addEventListener('click', () => setPanel(panel.classList.contains('hidden')));
+document.addEventListener('keydown', e => { if(e.key === 'Escape') setPanel(false); });
+document.addEventListener('click', e => { if(!e.target.closest('#fabWrap')) setPanel(false); });
+
+// ===== Daftar harga otomatis dari PRICE =====
+const row = (a,b,c) => `<div class="flex justify-between gap-4 py-2.5 border-b border-forest/10 last:border-0"><span><span class="font-semibold">${a}</span>${c ? `<span class="block text-xs text-ink/60">${c}</span>` : ''}</span><span class="text-right font-semibold text-forest">${b}</span></div>`;
+$('tblPrivat').innerHTML = Object.entries(PRICE.privat.perPertemuan).map(([j,[lo,hi]]) => row(j, range(lo,hi), 'per pertemuan · 2× seminggu ≈ ' + range(lo*8,hi*8) + '/bulan')).join('');
+$('tblAkademik').innerHTML = Object.entries(PRICE.akademik).map(([j,p]) => row(j, p.range ? range(...p.range) : 'Dibahas via WhatsApp', 'Estimasi waktu: ' + p.waktu)).join('');
+const pk = Object.values(PRICE.paket);
+$('hargaNote').textContent = 'Faktor yang memengaruhi harga: jenjang, frekuensi, jumlah bantuan, dan kedekatan deadline. Les komputer/coding +' + rp(PRICE.privat.tambahanKomputer) + ' per pertemuan. Paket pendampingan rutin ≈ +' + Math.round((pk[1]-1)*100) + '%, intensif ≈ +' + Math.round((pk[2]-1)*100) + '%.';
+
+// ===== Banner promo, testimoni, menu mobile, bagikan =====
+if(PROMO){ $('promo').textContent = PROMO; $('promo').classList.remove('hidden'); }
+if(TESTIMONI.length){
+  $('testi').classList.remove('hidden');
+  $('testiList').innerHTML = TESTIMONI.map(t => `<figure class="bg-white rounded-2xl p-6 border border-forest/10"><blockquote class="text-sm leading-relaxed">“${t.isi}”</blockquote><figcaption class="mt-4 text-sm font-semibold text-forest">${t.nama}<span class="block font-normal text-ink/60">${t.peran}</span></figcaption></figure>`).join('');
+}
+$('menuBtn').addEventListener('click', () => { const o = $('mnav').classList.toggle('hidden'); $('menuBtn').setAttribute('aria-expanded', !o); });
+$('mnav').addEventListener('click', e => { if(e.target.tagName === 'A') $('mnav').classList.add('hidden'); });
+$('share').addEventListener('click', async () => {
+  const d = { title:'Tri Naldi – Guru Privat & Pendampingan Akademik', text:'Guru privat dan pendampingan akademik di Rumbai–Pekanbaru.', url:location.href };
+  try { if(navigator.share){ await navigator.share(d); return; } await navigator.clipboard.writeText(d.url); $('share').textContent = 'Link tersalin ✔'; }
+  catch(_) { window.open('https://wa.me/?text=' + encodeURIComponent(d.text + ' ' + d.url), '_blank'); }
+});
+
+// ===== Form bertahap (wizard) =====
+const GROUPS = {
+  'Akademik': ['Semua mata pelajaran','Pendampingan PR','Persiapan ulangan/UTS/UAS'],
+  'Mengaji': ['Iqra’ / Al-Qur’an','Tajwid','Hafalan surat pendek','Doa sehari-hari','Pembiasaan akhlak baik'],
+  'Komputer': ['Komputer dasar','Microsoft Office','Dasar coding']
+};
+const PRESETS = { 'Les sekolah': GROUPS['Akademik'], 'Paket mengaji': GROUPS['Mengaji'].slice(0,4), 'Belajar komputer': ['Komputer dasar','Microsoft Office'] };
+let step = 1;
+
+$('bidangPrivat').innerHTML = Object.entries(GROUPS).map(([g,a]) => `<div><p class="text-xs font-bold tracking-widest text-forest/60 uppercase mb-2">${g}</p><div class="flex flex-wrap gap-2">${a.map(b => `<label class="chip"><input type="checkbox" value="${b}" class="sr-only"><span class="chip-s">${b}</span></label>`).join('')}</div></div>`).join('');
+$('presets').innerHTML = Object.keys(PRESETS).map(k => `<button type="button" data-preset="${k}" class="seg-b">⚡ ${k}</button>`).join('');
+$('fromPrivat').textContent = rp(Math.min(...Object.values(PRICE.privat.perPertemuan).map(v => v[0])));
+$('fromAkademik').textContent = rp(Math.min(...Object.values(PRICE.akademik).filter(p => p.range).map(p => p.range[0])));
+
+function seg(id){
+  const s = $(id);
+  $('seg-' + id).innerHTML = [...s.options].map(o => `<button type="button" class="seg-b" data-v="${o.value}" aria-pressed="${o.value === s.value}">${o.text}</button>`).join('');
+}
+['jenjang','freq','jenis','paket'].forEach(seg);
+
+function showErr(m){ $('err').textContent = m; $('err').classList.remove('hidden'); }
+function valid(n){
+  if(n === 2 && sel.value === 'privat' && !checked('bidangPrivat').length){ showErr('Pilih minimal satu kebutuhan belajar, atau gunakan paket cepat di atas.'); return false; }
+  if(n === 2 && sel.value === 'akademik' && !$('judul').value.trim()){ showErr('Isi judul atau topik dulu, judul sementara juga boleh.'); $('judul').focus(); return false; }
+  if(n === 3 && !$('nama').value.trim()){ showErr('Isi nama dulu supaya kami tahu siapa yang menghubungi.'); $('nama').focus(); return false; }
+  return true;
+}
+function go(n, scroll){
+  step = n;
+  $('err').classList.add('hidden');
+  document.querySelectorAll('[data-step]').forEach(p => p.classList.toggle('hidden', +p.dataset.step !== n));
+  document.querySelectorAll('[data-dot]').forEach(d => { const i = +d.dataset.dot; d.classList.toggle('on', i === n); d.classList.toggle('done', i < n); });
+  $('bar').style.width = (n * 100 / 3) + '%';
+  $('prevBtn').classList.toggle('hidden', n === 1);
+  $('nextBtn').classList.toggle('hidden', n === 3);
+  $('sendBtn').classList.toggle('hidden', n !== 3);
+  if(scroll) $('orderForm').scrollIntoView({ behavior:'smooth', block:'start' });
+}
+$('nextBtn').addEventListener('click', () => { if(valid(step)) go(step + 1, true); });
+$('prevBtn').addEventListener('click', () => go(step - 1, true));
+document.querySelectorAll('[data-dot]').forEach(d => d.addEventListener('click', () => { const i = +d.dataset.dot; if(i < step) go(i, true); }));
+
+$('orderForm').addEventListener('click', e => {
+  const sg = e.target.closest('.seg-b[data-v]');
+  if(sg){ const s = $(sg.parentElement.dataset.for); s.value = sg.dataset.v; sg.parentElement.querySelectorAll('.seg-b').forEach(b => b.setAttribute('aria-pressed', b === sg)); s.dispatchEvent(new Event('change', { bubbles:true })); return; }
+  const sv = e.target.closest('[data-svc]');
+  if(sv){ sel.value = sv.dataset.svc; sel.dispatchEvent(new Event('change', { bubbles:true })); return; }
+  const pr = e.target.closest('[data-preset]');
+  if(pr){ const want = PRESETS[pr.dataset.preset]; document.querySelectorAll('#bidangPrivat input').forEach(i => i.checked = want.includes(i.value)); $('orderForm').dispatchEvent(new Event('change')); }
+});
+
+// Footer
+[['f1','privat'],['f2','akademik']].forEach(([id,k]) => { $(id).textContent = WA[k].label; $(id).href = 'https://wa.me/' + WA[k].number; });
+
+fillForm();
+</script>
+</body>
+</html>
